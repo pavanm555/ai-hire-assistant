@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+langgraph
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+PyMuPDF
+
